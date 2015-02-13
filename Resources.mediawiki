@@ -1,3 +1,9 @@
-Resources
+<h1>Resources<h1/>
 
-[Minerals]
+<p>Galactic Currency<p/>
+<p>Energy<p/>
+<p>Oxygen<p/>
+<p>Water<p/>
+<p>Food<p/>
+<p>Minerals<p/>
+<p>Dark Mater (premium)<p/>
